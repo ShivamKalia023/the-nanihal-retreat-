@@ -16,45 +16,39 @@ const DATA = {
 
     /* ----- Rooms ----- */
     rooms: [
-        { id: 101, number: '101', type: 'Mittii Stay', floor: 1, price: 1200, status: 'available', cleanStatus: 'clean', amenities: ['WiFi', 'TV', 'AC'], maxGuests: 2, icon: 'fa-bed', description: 'Cozy mitti-scented room with village vibes.' },
-        { id: 102, number: '102', type: 'Mittii Stay', floor: 1, price: 1200, status: 'occupied', cleanStatus: 'occupied', amenities: ['WiFi', 'TV', 'AC'], maxGuests: 2, icon: 'fa-bed', description: 'Simple peaceful nani ghar experience.' },
-        { id: 103, number: '103', type: 'Pind Room', floor: 1, price: 2000, status: 'available', cleanStatus: 'clean', amenities: ['WiFi', 'TV', 'AC', 'Balcony'], maxGuests: 3, icon: 'fa-bed', description: 'Spacious Punjabi pind themed room.' },
-
-        { id: 201, number: '201', type: 'Pind Room', floor: 2, price: 2000, status: 'occupied', cleanStatus: 'dnd', amenities: ['WiFi', 'TV', 'AC', 'Balcony'], maxGuests: 3, icon: 'fa-bed', description: 'Village balcony feel.' },
-        { id: 202, number: '202', type: 'Khet View Room', floor: 2, price: 3500, status: 'available', cleanStatus: 'clean', amenities: ['WiFi', 'TV', 'AC'], maxGuests: 4, icon: 'fa-star', description: 'Beautiful farm (khet) facing room.' },
-        { id: 203, number: '203', type: 'Khet View Room', floor: 2, price: 3500, status: 'reserved', cleanStatus: 'clean', amenities: ['WiFi', 'TV', 'AC'], maxGuests: 4, icon: 'fa-star', description: 'Peaceful natural surroundings.' },
-
-        { id: 302, number: '302', type: 'Pind Room', floor: 3, price: 2200, status: 'available', cleanStatus: 'dirty', amenities: ['WiFi', 'TV', 'AC'], maxGuests: 3, icon: 'fa-bed', description: 'Rustic premium village room.' },
-        { id: 303, number: '303', type: 'Nani’s Aangan Room', floor: 3, price: 6000, status: 'available', cleanStatus: 'clean', amenities: ['WiFi', 'TV', 'AC', 'Living Room'], maxGuests: 6, icon: 'fa-crown', description: 'Full nani house experience.' },
+    { id: 101, number: '101', type: 'Mittii Stay', floor: 1, price: 1200, status: 'available', cleanStatus: 'clean', image: '../images/rooms/mittii-stay.jpeg', amenities: ['WiFi', 'TV', 'AC'], maxGuests: 2, icon: 'fa-bed', description: 'Cozy mitti-scented room with village vibes.' },
+    { id: 102, number: '102', type: 'Mittii Stay', floor: 1, price: 1200, status: 'occupied', cleanStatus: 'occupied', image: '../images/rooms/mittii-stay.jpeg', amenities: ['WiFi', 'TV', 'AC'], maxGuests: 2, icon: 'fa-bed', description: 'Simple peaceful nani ghar experience.' },
+    { id: 103, number: '103', type: 'Pind Room', floor: 1, price: 2000, status: 'available', cleanStatus: 'clean', image: '../images/rooms/pind-room.jpeg', amenities: ['WiFi', 'TV', 'AC', 'Balcony'], maxGuests: 3, icon: 'fa-bed', description: 'Spacious Punjabi pind themed room.' },
+    { id: 201, number: '201', type: 'Pind Room', floor: 2, price: 2000, status: 'occupied', cleanStatus: 'dnd', image: '../images/rooms/pind-room.jpeg', amenities: ['WiFi', 'TV', 'AC', 'Balcony'], maxGuests: 3, icon: 'fa-bed', description: 'Village balcony feel.' },
+    { id: 202, number: '202', type: 'Khet View Room', floor: 2, price: 3500, status: 'available', cleanStatus: 'clean', image: '../images/rooms/khet-view.jpeg', amenities: ['WiFi', 'TV', 'AC'], maxGuests: 4, icon: 'fa-star', description: 'Beautiful farm (khet) facing room.' },
+    { id: 203, number: '203', type: 'Khet View Room', floor: 2, price: 3500, status: 'reserved', cleanStatus: 'clean', image: '../images/rooms/khet-view.jpeg', amenities: ['WiFi', 'TV', 'AC'], maxGuests: 4, icon: 'fa-star', description: 'Peaceful natural surroundings.' },
+    { id: 302, number: '302', type: 'Pind Room', floor: 3, price: 2200, status: 'available', cleanStatus: 'dirty', image: '../images/rooms/pind-room.jpeg', amenities: ['WiFi', 'TV', 'AC'], maxGuests: 3, icon: 'fa-bed', description: 'Rustic premium village room.' },
+    { id: 303, number: '303', type: 'Nani\'s Aangan Room', floor: 3, price: 6000, status: 'available', cleanStatus: 'clean', image: '../images/rooms/nani-aangan.jpeg', amenities: ['WiFi', 'TV', 'AC', 'Living Room'], maxGuests: 6, icon: 'fa-crown', description: 'Full nani house experience.' },
     ],
 
     /* ----- Bookings ----- */
     bookings: [
-        { id: 'BK001', guestId: 2, guestName: 'Shivam Kalia', roomNumber: '102', roomType: 'Mittii Stay', checkIn: '2026-03-01', checkOut: '2026-03-04', status: 'checked-in', amount: 360, paymentStatus: 'paid', guests: 2 },
-        { id: 'BK002', guestId: 3, guestName: 'Yashvit', roomNumber: '201', roomType: 'Pind Room', checkIn: '2026-03-01', checkOut: '2026-03-05', status: 'checked-in', amount: 800, paymentStatus: 'paid', guests: 2 },
-        { id: 'BK003', guestId: 7, guestName: 'Harita', roomNumber: '203', roomType: 'Khet View Room', checkIn: '2026-03-02', checkOut: '2026-03-06', status: 'confirmed', amount: 1400, paymentStatus: 'paid', guests: 3 },
+        { id: 'BK001', guestId: 2, guestName: 'Shivam Kalia', roomNumber: '102', roomType: 'Mittii Stay', checkIn: '2026-03-01', checkOut: '2026-03-04', status: 'checked-in', amount: 3600, paymentStatus: 'paid', guests: 2 },
+        { id: 'BK002', guestId: 3, guestName: 'Yashvit', roomNumber: '201', roomType: 'Pind Room', checkIn: '2026-03-01', checkOut: '2026-03-05', status: 'checked-in', amount: 8000, paymentStatus: 'paid', guests: 2 },
+        { id: 'BK003', guestId: 7, guestName: 'Harita', roomNumber: '203', roomType: 'Khet View Room', checkIn: '2026-03-02', checkOut: '2026-03-06', status: 'confirmed', amount: 14000, paymentStatus: 'paid', guests: 3 },
     ],
 
 
     /* ----- Restaurant Menu ----- */
     menuItems: [
-        { id: 1, name: 'Aloo Paratha', category: 'Breakfast', price: 120, veg: true, description: 'Stuffed paratha with butter & curd.', available: true },
-        { id: 2, name: 'Chole Bhature', category: 'Breakfast', price: 150, veg: true, description: 'Spicy chole with fluffy bhature.', available: true },
-        { id: 3, name: 'Poha', category: 'Breakfast', price: 80, veg: true, description: 'Light poha with peanuts.', available: true },
-
-        { id: 4, name: 'Dal Makhani', category: 'Lunch', price: 220, veg: true, description: 'Creamy slow-cooked dal.', available: true },
-        { id: 5, name: 'Paneer Butter Masala', category: 'Lunch', price: 250, veg: true, description: 'Paneer in rich gravy.', available: true },
-        { id: 6, name: 'Butter Chicken', category: 'Lunch', price: 280, veg: false, description: 'Classic creamy chicken curry.', available: true },
-
-        { id: 7, name: 'Rajma Chawal', category: 'Dinner', price: 180, veg: true, description: 'Rajma served with rice.', available: true },
-        { id: 8, name: 'Sarso Ka Saag', category: 'Dinner', price: 160, veg: true, description: 'Classic Punjabi mustard greens served with makki di roti.', available: true },
-        { id: 9, name: 'Masala Chai', category: 'Beverages', price: 40, veg: true, description: 'Traditional chai.', available: true },
-        { id: 10, name: 'Lassi', category: 'Beverages', price: 60, veg: true, description: 'Sweet/salted yogurt drink.', available: true },
-
-        { id: 11, name: 'Gulab Jamun', category: 'Desserts', price: 90, veg: true, description: 'Soft syrup dessert.', available: true },
-        { id: 12, name: 'Jalebi', category: 'Desserts', price: 80, veg: true, description: 'Crispy sweet jalebi.', available: true },
+    { id: 1, name: 'Aloo Paratha', category: 'Breakfast', price: 120, veg: true, image: '../images/menu/aloo-paratha.png', description: 'Stuffed paratha with butter & curd.', available: true },
+    { id: 2, name: 'Chole Bhature', category: 'Breakfast', price: 150, veg: true, image: '../images/menu/chole-bhature.jpg', description: 'Spicy chole with fluffy bhature.', available: true },
+    { id: 3, name: 'Poha', category: 'Breakfast', price: 80, veg: true, image: '../images/menu/poha.jpg', description: 'Light poha with peanuts.', available: true },
+    { id: 4, name: 'Dal Makhani', category: 'Lunch', price: 220, veg: true, image: '../images/menu/dal-makhani.jpg', description: 'Creamy slow-cooked dal.', available: true },
+    { id: 5, name: 'Paneer Butter Masala', category: 'Lunch', price: 250, veg: true, image: '../images/menu/paneer-butter-masala.png', description: 'Paneer in rich gravy.', available: true },
+    { id: 6, name: 'Butter Chicken', category: 'Lunch', price: 280, veg: false, image: '../images/menu/butter-chicken.jpeg', description: 'Classic creamy chicken curry.', available: true },
+    { id: 7, name: 'Rajma Chawal', category: 'Dinner', price: 180, veg: true, image: '../images/menu/rajma-chawal.png', description: 'Rajma served with rice.', available: true },
+    { id: 8, name: 'Sarso Ka Saag', category: 'Dinner', price: 160, veg: true, image: '../images/menu/sarso-ka-saag.png', description: 'Classic Punjabi mustard greens served with makki di roti.', available: true },
+    { id: 9, name: 'Masala Chai', category: 'Beverages', price: 40, veg: true, image: '../images/menu/masala-chai.png', description: 'Traditional chai.', available: true },
+    { id: 10, name: 'Lassi', category: 'Beverages', price: 60, veg: true, image: '../images/menu/lassi.png', description: 'Sweet/salted yogurt drink.', available: true },
+    { id: 11, name: 'Gulab Jamun', category: 'Desserts', price: 90, veg: true, image: '../images/menu/gulab-jamun.png', description: 'Soft syrup dessert.', available: true },
+    { id: 12, name: 'Jalebi', category: 'Desserts', price: 80, veg: true, image: '../images/menu/jalebi.jpeg', description: 'Crispy sweet jalebi.', available: true },
     ],
-
 
     /* ----- Food Orders ----- */
     orders: [
@@ -69,13 +63,13 @@ const DATA = {
 
     /* ----- Staff ----- */
     staff: [
-        { id: 4, name: 'Ustat Singh', email: 'ustat@grandhotel.com', role: 'Receptionist', status: 'active', shift: 'Morning (6AM-2PM)', joined: '2024-03-15', phone: '+91 98201 11234' },
-        { id: 5, name: 'Shivam Kalia', email: 'shivam@grandhotel.com', role: 'Housekeeping', status: 'active', shift: 'Morning (6AM-2PM)', joined: '2024-06-01', phone: '+91 87654 22345' },
-        { id: 6, name: 'Chef Yashvit', email: 'yashvit@grandhotel.com', role: 'Chef', status: 'active', shift: 'Split (6AM-10AM, 5PM-10PM)', joined: '2023-01-10', phone: '+91 99871 33456' },
-        { id: 8, name: 'Harsh', email: 'harsh@grandhotel.com', role: 'Receptionist', status: 'active', shift: 'Evening (2PM-10PM)', joined: '2024-08-20', phone: '+91 96543 44567' },
-        { id: 9, name: 'Tanisha', email: 'tanisha@grandhotel.com', role: 'Housekeeping', status: 'active', shift: 'Evening (2PM-10PM)', joined: '2025-01-05', phone: '+91 91234 55678' },
-        { id: 10, name: 'Ayush', email: 'ayush@grandhotel.com', role: 'Chef', status: 'on-leave', shift: 'Evening (5PM-11PM)', joined: '2024-04-12', phone: '+91 88765 66789' },
-        { id: 11, name: 'Harita', email: 'harita@grandhotel.com', role: 'Housekeeping', status: 'active', shift: 'Night (10PM-6AM)', joined: '2025-02-15', phone: '+91 70123 77890' },
+        { id: 4, name: 'Ustat Singh', email: 'ustat@nanihal.com', role: 'Receptionist', status: 'active', shift: 'Morning (6AM-2PM)', joined: '2024-03-15', phone: '+91 98201 11234' },
+        { id: 5, name: 'Shivam Kalia', email: 'shivam@nanihal.com', role: 'Housekeeping', status: 'active', shift: 'Morning (6AM-2PM)', joined: '2024-06-01', phone: '+91 87654 22345' },
+        { id: 6, name: 'Chef Yashvit', email: 'yashvit@nanihal.com', role: 'Chef', status: 'active', shift: 'Split (6AM-10AM, 5PM-10PM)', joined: '2023-01-10', phone: '+91 99871 33456' },
+        { id: 8, name: 'Harsh', email: 'harsh@nanihal.com', role: 'Receptionist', status: 'active', shift: 'Evening (2PM-10PM)', joined: '2024-08-20', phone: '+91 96543 44567' },
+        { id: 9, name: 'Tanisha', email: 'tanisha@nanihal.com', role: 'Housekeeping', status: 'active', shift: 'Evening (2PM-10PM)', joined: '2025-01-05', phone: '+91 91234 55678' },
+        { id: 10, name: 'Ayush', email: 'ayush@nanihal.com', role: 'Chef', status: 'on-leave', shift: 'Evening (5PM-11PM)', joined: '2024-04-12', phone: '+91 88765 66789' },
+        { id: 11, name: 'Harita', email: 'harita@nanihal.com', role: 'Housekeeping', status: 'active', shift: 'Night (10PM-6AM)', joined: '2025-02-15', phone: '+91 70123 77890' },
     ],
 
     /* ----- Reviews ----- */
@@ -118,7 +112,7 @@ const DATA = {
         { id: 1, item: 'Basmati Rice', currentStock: 3, unit: 'kg', minStock: 5, category: 'Grains' },
         { id: 2, item: 'Paneer', currentStock: 2, unit: 'kg', minStock: 4, category: 'Dairy' },
         { id: 3, item: 'Fresh Cream', currentStock: 1, unit: 'L', minStock: 3, category: 'Dairy' },
-        { id: 4, item: 'Prawns', currentStock: 2, unit: 'pcs', minStock: 4, category: 'Seafood' },
+        { id: 4, item: 'Milk', currentStock: 3, unit: 'L', minStock: 4, category: 'Dairy' },
         { id: 5, item: 'Mustard Oil', currentStock: 1, unit: 'bottle', minStock: 2, category: 'Pantry' },
     ],
 
@@ -132,7 +126,7 @@ const DATA = {
 
     /* ----- Hotel Settings ----- */
     settings: {
-        hotelName: 'The Grand Hotel',
+        hotelName: 'The Nanihal Retreat',
         tagline: 'Wahi Bachpan, Wahi Pyar, Wahi Gha',
         currency: 'IND',
         currencySymbol: '₹',

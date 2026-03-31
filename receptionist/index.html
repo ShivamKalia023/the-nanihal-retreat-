@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Grand Hotel - Receptionist Dashboard</title>
+    <title>The Nanihal Retreat - Receptionist Dashboard</title>
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 <div class="dashboard">
     <aside class="sidebar">
-        <div class="sidebar-header"><i class="fas fa-hotel"></i><h2>The Grand Hotel</h2><p>Receptionist Panel</p></div>
+        <div class="sidebar-header"><i class="fas fa-hotel"></i><h2>The Nanihal Retreat</h2><p>Receptionist Panel</p></div>
         <nav class="sidebar-nav">
             <div class="nav-item active" data-section="sec-overview" data-title="Dashboard Overview"><i class="fas fa-th-large"></i> Overview</div>
             <div class="nav-item" data-section="sec-reservations" data-title="Reservations"><i class="fas fa-calendar-alt"></i> Reservations</div>
@@ -230,11 +230,11 @@ function searchGuests() {
     const filtered = q ? guests.filter(g => g.name.toLowerCase().includes(q) || g.email.toLowerCase().includes(q)) : guests;
     const bookingsByGuest = (gId) => DATA.bookings.filter(b => b.guestId === gId);
     document.getElementById('guestResults').innerHTML = filtered.map(g => `
-        <div class="card mb-15">
-            <div class="card-body d-flex align-center gap-20">
+        <div class="card mb-15" style="background:var(--bg-card);border-color:var(--border);">
+        <div class="card-body d-flex align-center gap-20">
                 <div class="profile-avatar" style="width:50px;height:50px;font-size:18px;">${g.avatar}</div>
                 <div class="flex-1">
-                    <h4 style="color:#1a1a2e;">${g.name}</h4>
+                    <h4 style="color:var(--cream);">${g.name}</h4>
                     <p class="text-sm text-muted">${g.email} | ${g.phone || 'No phone'}</p>
                     <p class="text-sm">Bookings: <strong>${bookingsByGuest(g.id).length}</strong> | Loyalty: ${statusBadge(g.loyalty || 'Standard')}</p>
                 </div>

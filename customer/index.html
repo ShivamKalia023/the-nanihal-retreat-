@@ -39,7 +39,7 @@
                 <div class="notification-bell" onclick="document.querySelector('[data-section=sec-history]').click()">
                     <i class="fas fa-bell"></i><span class="count">2</span>
                 </div>
-                <div class="user-avatar"><div class="avatar">US</div><span> Ustat Singh</span></div>
+                <div class="user-avatar"><div class="avatar">SK</div><span> Shivam Kalia</span></div>
             </div>
         </header>
 
@@ -280,7 +280,10 @@ function loadRooms(rooms) {
 
 function roomCardHTML(r) {
     return `<div class="room-card">
-        <div class="room-img"><i class="fas ${r.icon}"></i><div class="room-badge">${statusBadge(r.status)}</div></div>
+        <div class="room-img">
+            <img src="${r.image}" alt="${r.type}" onerror="this.parentElement.style.background='linear-gradient(135deg,#1a1510,#2d4a3e,#111)'">
+            <div class="room-badge">${statusBadge(r.status)}</div>
+        </div>
         <div class="room-info">
             <h3>Room ${r.number}</h3>
             <div class="room-type">${r.type} Room — Floor ${r.floor}</div>
@@ -424,7 +427,10 @@ function loadMenu(category) {
     const items = category === 'All' ? DATA.menuItems : DATA.menuItems.filter(m => m.category === category);
     document.getElementById('menuGrid').innerHTML = items.map(m => `
         <div class="menu-card">
-            <div class="menu-img"><span>${m.icon}</span><div class="veg-badge"><span class="badge ${m.veg ? 'badge-veg' : 'badge-nonveg'}">${m.veg ? 'Veg' : 'Non-Veg'}</span></div></div>
+            <div class="menu-img">
+                <img src="${m.image}" alt="${m.name}" style="width:100%;height:160px;object-fit:cover;border-radius:8px 8px 0 0;" onerror="this.style.display='none'">
+                <div class="veg-badge"><span class="badge ${m.veg ? 'badge-veg' : 'badge-nonveg'}">${m.veg ? 'Veg' : 'Non-Veg'}</span></div>
+            </div>
             <div class="menu-info"><h4>${m.name}</h4><p class="menu-desc">${m.description}</p><p class="menu-price">${formatCurrency(m.price)}</p></div>
             <div class="menu-actions"><button class="btn btn-primary btn-sm btn-block" onclick="addToCart(${m.id})"><i class="fas fa-plus"></i> Add to Cart</button></div>
         </div>`).join('');

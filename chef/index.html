@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Grand Hotel - Chef Dashboard</title>
+    <title>The Nanihal Retreat - Chef Dashboard</title>
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
@@ -66,7 +66,7 @@
                     <button class="tab-btn" onclick="filterMenuMgmt('Desserts',this)">Desserts</button>
                 </div>
                 <div class="table-container">
-                    <table class="data-table"><thead><tr><th>Icon</th><th>Name</th><th>Category</th><th>Price</th><th>Type</th><th>Status</th><th>Actions</th></tr></thead>
+                    <table class="data-table"><thead><tr><th>Photo</th><th>Name</th><th>Category</th><th>Price</th><th>Type</th><th>Status</th><th>Actions</th></tr></thead>
                     <tbody id="menuTable"></tbody></table>
                 </div>
             </div>
@@ -208,9 +208,13 @@ function filterOrders(status, btn) {
 /* ----- Menu Management ----- */
 function loadMenuMgmt(cat) {
     const items = cat === 'All' ? DATA.menuItems : DATA.menuItems.filter(m => m.category === cat);
-    document.getElementById('menuTable').innerHTML = items.map(m => `
+        document.getElementById('menuTable').innerHTML = items.map(m => `
         <tr>
-            <td style="font-size:24px;">${m.icon}</td>
+            <td>
+                <img src="${m.image}" alt="${m.name}" 
+                     style="width:50px;height:50px;object-fit:cover;border-radius:6px;"
+                     onerror="this.style.display='none'">
+            </td>
             <td><strong>${m.name}</strong><br><span class="text-sm text-muted">${m.description.substring(0,40)}...</span></td>
             <td>${m.category}</td><td>${formatCurrency(m.price)}</td>
             <td><span class="badge ${m.veg ? 'badge-veg' : 'badge-nonveg'}">${m.veg ? 'Veg' : 'Non-Veg'}</span></td>

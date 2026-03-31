@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Grand Hotel - Admin Dashboard</title>
+    <title>The Nanihal Retreat - Admin Dashboard</title>
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
@@ -83,7 +83,7 @@
                 <h3 class="section-title">All Bookings</h3>
                 <div class="filters-bar">
                     <div class="filter-group"><label>Status</label><select id="bkFilterStatus" onchange="loadAdminBookings()"><option value="">All</option><option>confirmed</option><option>checked-in</option><option>pending</option><option>completed</option><option>cancelled</option></select></div>
-                    <div class="filter-group"><label>Room Type</label><select id="bkFilterType" onchange="loadAdminBookings()"><option value="">All</option><option>Standard</option><option>Deluxe</option><option>Suite</option><option>Presidential</option></select></div>
+                    <div class="filter-group"><label>Room Type</label><select id="bkFilterType" onchange="loadAdminBookings()"><option value="">All</option><option>Mittii Stay</option><option>Pind Room</option><option>Khet View Room</option><option>Nani&apos;s Aangan Room</option></select></div>
                     <div class="filter-group"><label>Date From</label><input type="date" id="bkFilterFrom" onchange="loadAdminBookings()"></div>
                     <button class="btn btn-sm btn-navy" onclick="resetBookingFilters()"><i class="fas fa-redo"></i> Reset</button>
                 </div>
@@ -359,7 +359,7 @@ function loadReports() {
     });
 
     // Revenue by type
-    const types = ['Standard', 'Deluxe', 'Suite', 'Presidential'];
+    const types = ['Mittii Stay', 'Pind Room', 'Khet View Room', 'Nani’s Aangan Room'];
     document.getElementById('revByTypeTable').innerHTML = types.map(t => {
         const bks = DATA.bookings.filter(b => b.roomType === t);
         const rev = bks.reduce((s, b) => s + b.amount, 0);
